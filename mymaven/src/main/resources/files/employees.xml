@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<employees>
+    <employees id="101">
+        <age>90</age>
+        <firstname>Juan</firstname>
+        <lastname>Luna</lastname>
+        <salary>100000.0</salary>
+    </employees>
+    <employees id="102">
+        <age>89</age>
+        <firstname>Maria</firstname>
+        <lastname>Clara</lastname>
+        <salary>100001.0</salary>
+    </employees>
+</employees>
